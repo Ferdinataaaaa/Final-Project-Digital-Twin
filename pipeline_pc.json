@@ -1,0 +1,1 @@
+["auto_las/t_5_2.laz", {"type": "filters.crop", "bounds": "([468669.000000,469168.999999],[9891784.000000,9892283.999999])"}, {"type": "filters.range", "limits": "Classification[2:2]"}, {"type": "writers.las", "filename": "hasil/pointcloud_ground/t_5_2.laz", "compression": "laszip", "forward": "all"}]

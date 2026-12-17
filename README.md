@@ -27,5 +27,6 @@ Aplikasi web visualisasi *Digital Twin* Kawasan Inti Pusat Pemerintahan (KIPP), 
 Seluruh skrip Python di bawah ini dijalankan melalui **OSGeo4W Shell**:
 
 1. **`proses.ikn.py`:** Membagi *point cloud* ke dalam *tiles*, melakukan *filtering noise* dan klasifikasi *ground*, membuat DEM (*DTM*, *DSM*, *Slope*, *Hillshade*), serta menghasilkan kontur dengan interval 1 meter.
-2. **`gabung_pointcloud.py`:** Menyatukan kembali *point cloud* jika dibutuhkan, termasuk menghasilkan data yang berasal dari *ground*.
-3. **`Terrain.py` & `terrain_raster.py`:** `Terrain.py` digunakan untuk membuat *terrain* 3D berdasarkan DTM yang telah dihasilkan, sedangkan `terrain_raster.py` mengubah *terrain* menjadi *tiles* agar lebih ringan saat di-*load* ke web.
+2. **`buat_tile_raster.py`** digunakan untuk membagi layer raster menjadi tiles agar lebih ringan saat dimasukkkan ke web
+3. **`gabung_pointcloud.py`:** Menyatukan kembali *point cloud* jika dibutuhkan, termasuk menghasilkan data yang berasal dari *ground*.
+4. **`Terrain.py` digunakan untuk membuat *terrain* 3D berdasarkan DTM yang telah dihasilkan dan mengubah *terrain* menjadi *tiles* agar lebih ringan saat di-*load* ke web.
